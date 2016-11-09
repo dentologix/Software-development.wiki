@@ -1,0 +1,1 @@
+Zavrsiti zip, biti ispeglan, imati narudjbu zuba izvana naplaćenu, razmisliti za dalje koji su koraci za krajnji cilj i za ostvarivanje vc investicije
